@@ -11,6 +11,7 @@
 		849F4A282F335660006A4D36 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849F4A242F33565F006A4D36 /* ContentView.swift */; };
 		849F4A292F335660006A4D36 /* KupalineOU_TestApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849F4A252F33565F006A4D36 /* KupalineOU_TestApp.swift */; };
 		849F4A362F3358C2006A4D36 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849F4A352F3358C2006A4D36 /* AppState.swift */; };
+		849F4A382F335A21006A4D36 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849F4A372F335A21006A4D36 /* SplashView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,6 +20,7 @@
 		849F4A242F33565F006A4D36 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		849F4A252F33565F006A4D36 /* KupalineOU_TestApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KupalineOU_TestApp.swift; sourceTree = "<group>"; };
 		849F4A352F3358C2006A4D36 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		849F4A372F335A21006A4D36 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -98,6 +100,7 @@
 		849F4A2F2F335787006A4D36 /* SplashView */ = {
 			isa = PBXGroup;
 			children = (
+				849F4A372F335A21006A4D36 /* SplashView.swift */,
 			);
 			path = SplashView;
 			sourceTree = "<group>";
@@ -205,6 +208,7 @@
 			files = (
 				849F4A362F3358C2006A4D36 /* AppState.swift in Sources */,
 				849F4A282F335660006A4D36 /* ContentView.swift in Sources */,
+				849F4A382F335A21006A4D36 /* SplashView.swift in Sources */,
 				849F4A292F335660006A4D36 /* KupalineOU_TestApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
