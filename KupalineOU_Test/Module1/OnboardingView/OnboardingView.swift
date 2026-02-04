@@ -8,8 +8,29 @@
 import SwiftUI
 
 struct OnboardingView: View {
+    
+    @State private var page = 0
+    let totalPages = 3
+    
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        VStack {
+            TabView(selection: $page) {
+//                 Уточнить про то, что аргумент должен быть интегером
+                ForEach(0..<totalPages) { i in
+                    Text("Онбординг \(i + 1)")
+                        .tag(i)
+                }
+            }
+            .tabViewStyle(.page)
+            
+            Button(page == totalPages - 1 ? "Начать" : "Далее") {
+                if page == totalPages - 1 {
+                    UserDefaults.standard.set(true, forKey: "OnboardingFinished")
+                } else {
+                    page += 1
+                }
+            }
+        }
     }
 }
 
