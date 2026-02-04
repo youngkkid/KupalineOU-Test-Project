@@ -13,6 +13,8 @@
 		849F4A362F3358C2006A4D36 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849F4A352F3358C2006A4D36 /* AppState.swift */; };
 		849F4A382F335A21006A4D36 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849F4A372F335A21006A4D36 /* SplashView.swift */; };
 		849F4A3A2F335CE4006A4D36 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849F4A392F335CE4006A4D36 /* OnboardingView.swift */; };
+		849F4A3C2F335F99006A4D36 /* FinanceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849F4A3B2F335F99006A4D36 /* FinanceView.swift */; };
+		849F4A3E2F3360F7006A4D36 /* BarChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849F4A3D2F3360F7006A4D36 /* BarChartView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -23,6 +25,8 @@
 		849F4A352F3358C2006A4D36 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
 		849F4A372F335A21006A4D36 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
 		849F4A392F335CE4006A4D36 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		849F4A3B2F335F99006A4D36 /* FinanceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinanceView.swift; sourceTree = "<group>"; };
+		849F4A3D2F3360F7006A4D36 /* BarChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarChartView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -118,6 +122,8 @@
 		849F4A312F3357C2006A4D36 /* FinanceView */ = {
 			isa = PBXGroup;
 			children = (
+				849F4A3B2F335F99006A4D36 /* FinanceView.swift */,
+				849F4A3D2F3360F7006A4D36 /* BarChartView.swift */,
 			);
 			path = FinanceView;
 			sourceTree = "<group>";
@@ -210,8 +216,10 @@
 			buildActionMask = 2147483647;
 			files = (
 				849F4A362F3358C2006A4D36 /* AppState.swift in Sources */,
+				849F4A3C2F335F99006A4D36 /* FinanceView.swift in Sources */,
 				849F4A282F335660006A4D36 /* ContentView.swift in Sources */,
 				849F4A382F335A21006A4D36 /* SplashView.swift in Sources */,
+				849F4A3E2F3360F7006A4D36 /* BarChartView.swift in Sources */,
 				849F4A3A2F335CE4006A4D36 /* OnboardingView.swift in Sources */,
 				849F4A292F335660006A4D36 /* KupalineOU_TestApp.swift in Sources */,
 			);
