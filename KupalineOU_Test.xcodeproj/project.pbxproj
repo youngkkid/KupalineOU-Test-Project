@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		8444A42B2F3370F1000733C5 /* WebContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8444A42A2F3370F1000733C5 /* WebContainerView.swift */; };
 		849F4A272F335660006A4D36 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 849F4A232F33565F006A4D36 /* Assets.xcassets */; };
 		849F4A282F335660006A4D36 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849F4A242F33565F006A4D36 /* ContentView.swift */; };
 		849F4A292F335660006A4D36 /* KupalineOU_TestApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849F4A252F33565F006A4D36 /* KupalineOU_TestApp.swift */; };
@@ -18,6 +19,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		8444A42A2F3370F1000733C5 /* WebContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebContainerView.swift; sourceTree = "<group>"; };
 		849F4A152F33560F006A4D36 /* KupalineOU_Test.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KupalineOU_Test.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		849F4A232F33565F006A4D36 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		849F4A242F33565F006A4D36 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -139,6 +141,7 @@
 		849F4A342F3357EC006A4D36 /* WebContainerView */ = {
 			isa = PBXGroup;
 			children = (
+				8444A42A2F3370F1000733C5 /* WebContainerView.swift */,
 			);
 			path = WebContainerView;
 			sourceTree = "<group>";
@@ -220,6 +223,7 @@
 				849F4A282F335660006A4D36 /* ContentView.swift in Sources */,
 				849F4A382F335A21006A4D36 /* SplashView.swift in Sources */,
 				849F4A3E2F3360F7006A4D36 /* BarChartView.swift in Sources */,
+				8444A42B2F3370F1000733C5 /* WebContainerView.swift in Sources */,
 				849F4A3A2F335CE4006A4D36 /* OnboardingView.swift in Sources */,
 				849F4A292F335660006A4D36 /* KupalineOU_TestApp.swift in Sources */,
 			);
@@ -359,7 +363,9 @@
 				DEVELOPMENT_TEAM = V65FFL4V3Y;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "KupalineOU-Test-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = KupalineOU;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Camera access required for site functionality";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -393,7 +399,9 @@
 				DEVELOPMENT_TEAM = V65FFL4V3Y;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "KupalineOU-Test-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = KupalineOU;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Camera access required for site functionality";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
