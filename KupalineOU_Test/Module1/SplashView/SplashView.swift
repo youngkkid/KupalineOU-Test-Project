@@ -32,6 +32,12 @@ struct SplashView: View {
             guard let link = URL(string: json.url) else {
                 throw URLError(.badURL)
             }
+//            НЕЙМИНГ КЛЮЧА!!!!!
+            UserDefaults.standard.set(link.absoluteString, forKey: "savedURL")
+            await MainActor.run {
+                appState.root = .module2(url: link)
+            }
+            
         } catch {
             // ТАКЖЕ НЕ ЗАБЫТЬ ПОМЕНЯТЬ КЛЮЧ!!!!!
             UserDefaults.standard.set(true, forKey: "forceModule1")
@@ -47,6 +53,7 @@ struct SplashView: View {
     }
 }
 
+// УТОЧНИТЬ, как правильно сделать превью????
 #Preview {
     SplashView()
 }
