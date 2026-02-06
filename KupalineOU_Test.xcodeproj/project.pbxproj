@@ -8,8 +8,14 @@
 
 /* Begin PBXBuildFile section */
 		8444A42B2F3370F1000733C5 /* WebContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8444A42A2F3370F1000733C5 /* WebContainerView.swift */; };
+		8444A42E2F33EF5D000733C5 /* WebHostingController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8444A42D2F33EF5D000733C5 /* WebHostingController.swift */; };
+		8444A4302F33F06B000733C5 /* WebRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8444A42F2F33F06B000733C5 /* WebRootView.swift */; };
+		847FE8682F349F32001F4C63 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 847FE8672F349F32001F4C63 /* AppDelegate.swift */; };
+		84844EE82F35D49800E24CC6 /* FinanceItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84844EE72F35D49800E24CC6 /* FinanceItem.swift */; };
+		84844EEA2F35D4E500E24CC6 /* Coordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84844EE92F35D4E500E24CC6 /* Coordinator.swift */; };
+		84844EED2F35D60300E24CC6 /* WebJSON.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84844EEC2F35D60300E24CC6 /* WebJSON.swift */; };
 		849F4A272F335660006A4D36 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 849F4A232F33565F006A4D36 /* Assets.xcassets */; };
-		849F4A282F335660006A4D36 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849F4A242F33565F006A4D36 /* ContentView.swift */; };
+		849F4A282F335660006A4D36 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849F4A242F33565F006A4D36 /* RootView.swift */; };
 		849F4A292F335660006A4D36 /* KupalineOU_TestApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849F4A252F33565F006A4D36 /* KupalineOU_TestApp.swift */; };
 		849F4A362F3358C2006A4D36 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849F4A352F3358C2006A4D36 /* AppState.swift */; };
 		849F4A382F335A21006A4D36 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849F4A372F335A21006A4D36 /* SplashView.swift */; };
@@ -20,9 +26,15 @@
 
 /* Begin PBXFileReference section */
 		8444A42A2F3370F1000733C5 /* WebContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebContainerView.swift; sourceTree = "<group>"; };
+		8444A42D2F33EF5D000733C5 /* WebHostingController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebHostingController.swift; sourceTree = "<group>"; };
+		8444A42F2F33F06B000733C5 /* WebRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebRootView.swift; sourceTree = "<group>"; };
+		847FE8672F349F32001F4C63 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		84844EE72F35D49800E24CC6 /* FinanceItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinanceItem.swift; sourceTree = "<group>"; };
+		84844EE92F35D4E500E24CC6 /* Coordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Coordinator.swift; sourceTree = "<group>"; };
+		84844EEC2F35D60300E24CC6 /* WebJSON.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebJSON.swift; sourceTree = "<group>"; };
 		849F4A152F33560F006A4D36 /* KupalineOU_Test.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KupalineOU_Test.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		849F4A232F33565F006A4D36 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		849F4A242F33565F006A4D36 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		849F4A242F33565F006A4D36 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 		849F4A252F33565F006A4D36 /* KupalineOU_TestApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KupalineOU_TestApp.swift; sourceTree = "<group>"; };
 		849F4A352F3358C2006A4D36 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
 		849F4A372F335A21006A4D36 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
@@ -42,6 +54,22 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		84844EE62F35D48D00E24CC6 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				84844EE72F35D49800E24CC6 /* FinanceItem.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		84844EEB2F35D5FB00E24CC6 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				84844EEC2F35D60300E24CC6 /* WebJSON.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
 		849F4A0C2F33560F006A4D36 = {
 			isa = PBXGroup;
 			children = (
@@ -62,13 +90,12 @@
 			isa = PBXGroup;
 			children = (
 				849F4A2A2F335748006A4D36 /* AppState */,
-				849F4A2B2F33574D006A4D36 /* Networking */,
+				849F4A2B2F33574D006A4D36 /* RootView */,
 				849F4A2C2F33575E006A4D36 /* Module1 */,
 				849F4A332F3357DE006A4D36 /* Module2 */,
-				849F4A2E2F335771006A4D36 /* Utilities */,
 				849F4A232F33565F006A4D36 /* Assets.xcassets */,
-				849F4A242F33565F006A4D36 /* ContentView.swift */,
 				849F4A252F33565F006A4D36 /* KupalineOU_TestApp.swift */,
+				847FE8672F349F32001F4C63 /* AppDelegate.swift */,
 			);
 			path = KupalineOU_Test;
 			sourceTree = "<group>";
@@ -81,11 +108,12 @@
 			path = AppState;
 			sourceTree = "<group>";
 		};
-		849F4A2B2F33574D006A4D36 /* Networking */ = {
+		849F4A2B2F33574D006A4D36 /* RootView */ = {
 			isa = PBXGroup;
 			children = (
+				849F4A242F33565F006A4D36 /* RootView.swift */,
 			);
-			path = Networking;
+			path = RootView;
 			sourceTree = "<group>";
 		};
 		849F4A2C2F33575E006A4D36 /* Module1 */ = {
@@ -98,16 +126,10 @@
 			path = Module1;
 			sourceTree = "<group>";
 		};
-		849F4A2E2F335771006A4D36 /* Utilities */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			path = Utilities;
-			sourceTree = "<group>";
-		};
 		849F4A2F2F335787006A4D36 /* SplashView */ = {
 			isa = PBXGroup;
 			children = (
+				84844EEB2F35D5FB00E24CC6 /* Models */,
 				849F4A372F335A21006A4D36 /* SplashView.swift */,
 			);
 			path = SplashView;
@@ -124,6 +146,7 @@
 		849F4A312F3357C2006A4D36 /* FinanceView */ = {
 			isa = PBXGroup;
 			children = (
+				84844EE62F35D48D00E24CC6 /* Models */,
 				849F4A3B2F335F99006A4D36 /* FinanceView.swift */,
 				849F4A3D2F3360F7006A4D36 /* BarChartView.swift */,
 			);
@@ -141,7 +164,10 @@
 		849F4A342F3357EC006A4D36 /* WebContainerView */ = {
 			isa = PBXGroup;
 			children = (
+				8444A42F2F33F06B000733C5 /* WebRootView.swift */,
+				8444A42D2F33EF5D000733C5 /* WebHostingController.swift */,
 				8444A42A2F3370F1000733C5 /* WebContainerView.swift */,
+				84844EE92F35D4E500E24CC6 /* Coordinator.swift */,
 			);
 			path = WebContainerView;
 			sourceTree = "<group>";
@@ -218,14 +244,20 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				84844EED2F35D60300E24CC6 /* WebJSON.swift in Sources */,
+				847FE8682F349F32001F4C63 /* AppDelegate.swift in Sources */,
+				8444A42E2F33EF5D000733C5 /* WebHostingController.swift in Sources */,
+				84844EEA2F35D4E500E24CC6 /* Coordinator.swift in Sources */,
 				849F4A362F3358C2006A4D36 /* AppState.swift in Sources */,
 				849F4A3C2F335F99006A4D36 /* FinanceView.swift in Sources */,
-				849F4A282F335660006A4D36 /* ContentView.swift in Sources */,
+				8444A4302F33F06B000733C5 /* WebRootView.swift in Sources */,
+				849F4A282F335660006A4D36 /* RootView.swift in Sources */,
 				849F4A382F335A21006A4D36 /* SplashView.swift in Sources */,
 				849F4A3E2F3360F7006A4D36 /* BarChartView.swift in Sources */,
 				8444A42B2F3370F1000733C5 /* WebContainerView.swift in Sources */,
 				849F4A3A2F335CE4006A4D36 /* OnboardingView.swift in Sources */,
 				849F4A292F335660006A4D36 /* KupalineOU_TestApp.swift in Sources */,
+				84844EE82F35D49800E24CC6 /* FinanceItem.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -369,8 +401,8 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -405,8 +437,8 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",

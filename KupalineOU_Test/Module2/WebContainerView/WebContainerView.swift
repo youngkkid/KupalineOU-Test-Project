@@ -22,16 +22,10 @@ struct WebContainerView: UIViewRepresentable {
         webView.navigationDelegate = context.coordinator
         webView.uiDelegate = context.coordinator
         
-        let swipeBack = UISwipeGestureRecognizer(
-            target: context.coordinator,
-            action: #selector(Coordinator.goBack)
-        )
+        let swipeBack = UISwipeGestureRecognizer(target: context.coordinator, action: #selector(Coordinator.goBack))
         swipeBack.direction = .right
         
-        let swipeForward = UISwipeGestureRecognizer(
-            target: context.coordinator,
-            action: #selector(Coordinator.goForward)
-        )
+        let swipeForward = UISwipeGestureRecognizer( target: context.coordinator, action: #selector(Coordinator.goForward))
         swipeForward.direction = .left
         
         webView.addGestureRecognizer(swipeBack)
@@ -54,38 +48,10 @@ struct WebContainerView: UIViewRepresentable {
     func makeCoordinator() -> Coordinator {
         Coordinator()
     }
-    
-    final class Coordinator: NSObject, WKNavigationDelegate, WKUIDelegate {
-        
-        weak var webView: WKWebView?
-        
-        @objc func goBack() {
-            webView?.goBack()
-        }
-        
-        @objc func goForward() {
-            webView?.goForward()
-        }
-        
-        @objc func refresh() {
-            webView?.reload()
-            webView?.scrollView.refreshControl?.endRefreshing()
-        }
-        
-        func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
-            UserDefaults.standard.set(webView.url?.absoluteString, forKey: "savedURL")
-        }
-        
-        func webView(_ webView: WKWebView, createWebViewWith configuration: WKWebViewConfiguration, for navigationAction: WKNavigationAction, windowFeatures: WKWindowFeatures) -> WKWebView? {
-            if navigationAction.targetFrame == nil {
-                webView.load(navigationAction.request)
-            }
-            return nil
-        }
-    }
-    
-
-    
-
 }
 
+#Preview {
+    WebContainerView(
+        url: URL(string: "https://apple.com")!
+    )
+}

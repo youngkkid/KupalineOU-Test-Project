@@ -9,13 +9,14 @@ import SwiftUI
 
 struct FinanceView: View {
     
-    // вынести в отдельный файл
     private let items: [FinanceItem] = [
         FinanceItem(day: "Пн", amount: 40),
         FinanceItem(day: "Вт", amount: -20),
         FinanceItem(day: "Ср", amount: 70),
         FinanceItem(day: "Чт", amount: -10),
-        FinanceItem(day: "Пт", amount: 90)
+        FinanceItem(day: "Пт", amount: 90),
+        FinanceItem(day: "Сб", amount: -10),
+        FinanceItem(day: "Вс", amount: -40)
     ]
     
     var body: some View {
@@ -26,7 +27,7 @@ struct FinanceView: View {
                     Text("Статистика")
                         .font(.headline)
                     
-                    BarChartView(values: [40, 70, 20, 90])
+                    BarChartView(values: [40, 20, 70, 60, 80, 50, 20])
                         .frame(height: 200)
                 }
                 .padding()
@@ -63,13 +64,6 @@ struct FinanceView: View {
         }
         .navigationTitle("Финансы")
     }
-}
-
-// вынести в отдельный файл
-struct FinanceItem: Identifiable {
-    let id = UUID()
-    let day: String
-    let amount: Double
 }
 
 

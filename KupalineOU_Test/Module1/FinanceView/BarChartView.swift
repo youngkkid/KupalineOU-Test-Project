@@ -26,5 +26,5 @@ struct BarChartView: View {
 }
 
 #Preview {
-    BarChartView(values: [40, 70, 20, 90])
+    BarChartView(values: [40, 70, 20, 90, 70])
 }
